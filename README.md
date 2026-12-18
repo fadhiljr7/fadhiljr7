@@ -93,7 +93,7 @@ gantt
 <table>
 <tr>
 <td align="center" width="33%"><b>📱 Build</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=swift,apple,figma&theme=dark" alt="Build stack" />
+  <img src="https://skillicons.dev/icons?i=swift,apple,figma,jupyter,ts,js,vite,astro&theme=dark&perline=4" alt="Build stack" />
 </td>
 <td align="center" width="33%"><b>⚙️ Serve</b><br/><br/>
   <img src="https://skillicons.dev/icons?i=py,flask,docker,postgres&theme=dark" alt="Backend stack" />
@@ -119,16 +119,11 @@ gantt
 ### 📈 Live Metrics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=fadhiljr7&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fadhiljr7&layout=compact&hide_border=true&theme=tokyonight&langs_count=6" alt="Top languages" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=fadhiljr7&theme=tokyonight&hide_border=true" alt="Streak" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://ghchart.rshah.org/38bdf8/fadhiljr7" alt="Contribution graph" />
 </p>
 
 <!-- ════════════════════════ CREDENTIALS ════════════════════════ -->
