@@ -1,4 +1,4 @@
-<!-- ════════════════════════ HEADER ════════════════════════p -->
+<!-- ════════════════════════ HEADER ════════════════════════ -->
 <p align="center">
   <a href="https://mufiiin.com/">
     <img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0f2027,50:203a43,100:2c5364&text=Muhammad%20Fadhil%20Abidin&fontColor=ffffff&fontSize=40&fontAlignY=36&desc=Build%20%E2%80%A2%20Ship%20%E2%80%A2%20Measure&descAlignY=58&descSize=18&animation=fadeIn" alt="Muhammad Fadhil Abidin" />
@@ -43,8 +43,8 @@ struct Fadhil: Developer {
     let languages = ["Swift", "Python", "SQL"]
     let alumni    = "Apple Developer Academy @ BINUS"
     let degrees   = [
-        .master("Information Systems"),
-        .bachelor("Informatics Engineering")
+        .master("Information Systems Management"),
+        .bachelor("Informatics (Computer Science)")
     ]
 
     func motto() -> String {
@@ -83,8 +83,8 @@ gantt
     GoTo Gojek Tokopedia                :d1, 2022-02, 2022-07
     Ministry of Tourism & Creative Econ :d2, 2024-10, 2024-11
     section 🎓 Study
-    B.Sc Informatics Engineering        :done, s1, 2019-08, 2023-08
-    M.Sc Information Systems            :done, s2, 2024-04, 2026-02
+    B.Sc Informatics (Computer Science) :done, s1, 2019-08, 2023-08
+    M.Sc Information Systems Management :done, s2, 2024-04, 2026-02
 ```
 
 <!-- ════════════════════════ STACK ════════════════════════ -->
